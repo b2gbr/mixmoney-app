@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MixMoney — connecting TikTok</title>
+<link rel="stylesheet" href="../../estilo.css">
+</head>
+<body><main>
+<h1>Connecting your TikTok account…</h1>
+<p>Returning to MixMoney on your computer. If nothing happens, make sure MixMoney is running on this computer.</p>
+<p class="pt">Voltando para o MixMoney no seu computador. Se nada acontecer, confira se o MixMoney está ligado neste computador.</p>
+<script>
+  // O TikTok só aceita endereço de retorno https: esta página devolve o login para o MixMoney local.
+  location.replace("http://localhost:8000/contas/tiktok/retorno" + location.search);
+</script>
+</main></body>
+</html>
