@@ -14,13 +14,17 @@
 <h2>2. Data we access</h2>
 <ul>
 <li><b>TikTok:</b> basic profile information (open ID, display name, avatar) and an access token, obtained when you choose "Login with TikTok", used only to show the connected account and to publish your clips with the Content Posting API.</li>
+<li><b>YouTube (Google):</b> an OAuth access token and refresh token with the <code>youtube.upload</code> scope, obtained when you choose "Conectar" and sign in with Google. MixMoney uses YouTube API Services only to upload the clips you approved to your own channel (videos.insert). It does not read, store or share any other YouTube or Google account data.</li>
 <li><b>Videos:</b> the videos and clips you choose to process, stored on your own computer.</li>
 </ul>
 <h2>3. How data is stored</h2>
 <p>Tokens and videos are stored only on your computer. They are not sold, shared with third parties, or used for advertising.</p>
-<h2>4. Retention and deletion</h2>
-<p>Original videos are deleted automatically after processing (by default after 24 hours). You can delete clips at any time. Disconnecting an account in MixMoney deletes its token; you can also revoke access in your TikTok settings (Security → Manage app permissions).</p>
-<h2>5. Contact</h2>
+<h2>4. YouTube API Services and Google</h2>
+<p>MixMoney uses YouTube API Services. By using MixMoney you also agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of your data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. You can revoke MixMoney's access to your Google account at any time at the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>.</p>
+<p>MixMoney does not use cookies or tracking, and does not allow third parties to serve content or ads or collect information through it.</p>
+<h2>5. Retention and deletion</h2>
+<p>Original videos are deleted automatically after processing (by default after 24 hours). You can delete clips at any time. Disconnecting an account in MixMoney deletes its token; you can also revoke access in your TikTok settings (Security → Manage app permissions) or in your Google account permissions page. YouTube tokens are deleted from your computer when you disconnect, and any stored YouTube API data is deleted or refreshed within 30 days. To request deletion or ask questions, open an issue at the contact link below.</p>
+<h2>6. Contact</h2>
 <p>Questions: open an issue at <a href="https://github.com/b2gbr/mixmoney-app/issues">github.com/b2gbr/mixmoney-app/issues</a>.</p>
 <p class="pt">Resumo em português: o MixMoney roda no seu computador; os tokens e vídeos ficam só nele, não são vendidos nem compartilhados, e podem ser apagados a qualquer momento.</p>
 <footer>MixMoney · <a href="./">Home</a> · <a href="termos.html">Terms</a></footer>

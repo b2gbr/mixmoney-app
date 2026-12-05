@@ -16,6 +16,12 @@
 <li>MixMoney uses the Content Posting API to upload the owner's clips to that account, at the times the owner chose.</li>
 <li>MixMoney only reads basic profile information (name and avatar) to show which account is connected.</li>
 </ul>
+<h2>How it uses YouTube</h2>
+<ul>
+<li>The owner connects their own YouTube channel by signing in with Google (OAuth 2.0). MixMoney only requests the <code>youtube.upload</code> scope.</li>
+<li>MixMoney uses the YouTube Data API (<code>videos.insert</code>) only to upload the Shorts the owner approved, with the title, description, tags and privacy setting the owner reviewed, to the owner's own channel.</li>
+<li>MixMoney uses YouTube API Services. By using MixMoney you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See our <a href="privacidade.html">Privacy Policy</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+</ul>
 <p class="pt">MixMoney é uma ferramenta pessoal que roda no computador do dono da conta: corta vídeos em clipes verticais, coloca legenda e publica nos horários escolhidos nas contas do próprio dono.</p>
 <footer>MixMoney · <a href="termos.html">Terms</a> · <a href="privacidade.html">Privacy</a></footer>
 </main></body>
